@@ -51,4 +51,6 @@
 
 •       Плаксунов Герман - ПП (Прикладное программирование)
 
+## Landing Page
 
+https://profound-salmiakki-49c5d6.netlify.app
